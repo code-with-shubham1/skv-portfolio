@@ -1,0 +1,23 @@
+#expand-face{display:grid;place-items:center;position:absolute;top:13%;right:6%;width:40px;height:40px;background:#08121ad9;color:var(--white);border-radius:50%;border:1px solid #ffffff25;z-index:2}
+#expand-face:hover{color:var(--a);border-color:var(--a)}
+#inside .close-up{width:100%;height:min(66vh,115vw);display:block;object-fit:cover;object-position:50% top;background:radial-gradient(#113849,#05080c 72%);border-radius:16px}
+#visual{isolation:isolate;max-width:740px;touch-action:pan-y}
+#visual:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,#00b9da1c,transparent 68%);pointer-events:none}
+#visual .reticle{width:82%;height:77%;margin-bottom:9%}
+#sculpture{position:absolute;inset:0;overflow:visible;mask-image:linear-gradient(#000 70%,transparent 95%);user-select:none}
+#sculpture img,#dots{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#revealed{position:absolute;inset:0;opacity:0}
+#reveal{position:absolute;bottom:3%;display:flex;align-items:center;justify-content:center;gap:10px;font:500 13px var(--mono);letter-spacing:.1em;text-transform:uppercase;background:#06171eee;border:1px solid #00f0ff85;border-radius:48px;min-width:148px;height:46px;color:var(--a);box-shadow:0 0 22px #00efff12;z-index:3}
+#reveal svg{fill:none;width:20px;height:20px;stroke:currentColor;stroke-width:1.65}
+#reveal:hover,#reveal:focus-visible{color:#051015;background:var(--a)}
+#motion{z-index:4}
+#visual #expand-face{right:7%;top:15%}
+@media(max-width:720px){#visual{margin-top:30px}#reveal{height:40px;font-size:12px;bottom:0;min-width:132px}}
+#dust{width:115%;height:115%;opacity:.66;z-index:-1}
+#face{inset:0 auto auto 30%;width:40%;height:40%;position:absolute;pointer-events:none}
+#revealed.tracking img{clip-path:inset(40% 0 0)}
+#sculpture{top:2%;bottom:-2%}
+#visual:before{opacity:.35}
+#face{top:-2%;height:42%}
+/* Keep the light trails behind the silhouette in dot mode. */
+#sculpture:before{content:"";position:absolute;inset:0;background:center / contain no-repeat url(portrait-full.webp);filter:brightness(.055) saturate(.5);opacity:.94;pointer-events:none}
